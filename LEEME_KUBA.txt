@@ -1,0 +1,12 @@
+KÜBA BARBER STUDIO — TURNOS
+
+SUBIR A GITHUB (repositorio Kuba-Barber-Studio): index.html, admin.html y portada.jpg (Add file > Upload files > Commit).
+Link del cliente:  https://kuba-barberstudio-turnos.github.io/Kuba-Barber-Studio/
+Link del admin:    el mismo terminado en admin.html (no lo compartas).
+firestore.rules NO se sube a GitHub: se pega en Firebase > Firestore > Reglas > Publicar.
+Firebase (proyecto kuba-barber) ya está configurado en los dos archivos.
+
+DATOS: lunes a sábado de 10:00 a 20:00 (const HORAS). WhatsApp 221 668-9746. IG @kuba.barberstudio y @fraan_balducci.
+PRECIO: botón "Precio del corte" en el panel (hoy $18.000 hasta el 15/12 y $20.000 desde el 16/12).
+MAPA: se ve dentro de la página (OpenStreetMap), Eva Perón e/ Pte. Perón y Don Bosco, Ensenada.
+portada.jpg: es la imagen que aparece cuando se comparte el link por WhatsApp.
